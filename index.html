@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sets character encoding for proper text rendering -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Ensures responsive design on mobile devices -->
+    <title>Netflix Login</title>
+    <!-- Page title displayed in browser tab -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Linking external CSS file -->
+  </head>
+  <body>
+    <nav>
+      <!-- Netflix logo linking to homepage -->
+      <a href="#"><img src="images/logo.svg" alt="logo" /></a>
+    </nav>
+
+    <!-- Wrapper container for the login form -->
+    <div class="form-wrapper">
+      <h2>Sign In</h2>
+
+      <!-- Login form -->
+      <form action="#">
+        <!-- Email/Phone input field -->
+        <div class="form-control">
+          <input type="text" required />
+          <!-- User is required to enter email/phone -->
+          <label>Email or phone number</label>
+        </div>
+
+        <!-- Password input field -->
+        <div class="form-control">
+          <input type="password" required />
+          <!-- Password input with required validation -->
+          <label>Password</label>
+        </div>
+
+        <!-- Submit button for logging in -->
+        <button type="submit">Sign In</button>
+
+        <!-- Additional helper options -->
+        <div class="form-help">
+          <!-- Remember me checkbox -->
+          <div class="remember-me">
+            <input type="checkbox" id="remember-me" />
+            <label for="remember-me">Remember me</label>
+          </div>
+
+          <!-- Forgot password/help link -->
+          <a href="#">Need help?</a>
+        </div>
+      </form>
+
+      <!-- Link to create a new Netflix account -->
+      <p>New to Netflix? <a href="#">Sign up now</a></p>
+
+      <!-- Additional security information -->
+      <small>
+        This page is protected by Google reCAPTCHA to ensure you're not a bot.
+        <a href="#">Learn more.</a>
+      </small>
+    </div>
+  </body>
+</html>
